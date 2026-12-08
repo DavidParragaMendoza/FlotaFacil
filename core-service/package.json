@@ -7,6 +7,7 @@
 		"test": "vitest run",
 		"test:coverage": "vitest run --coverage",
 		"test:mutation": "stryker run",
+		"test:integration": "node --test tests/*.integration.test.mjs",
 		"lint": "biome check",
 		"build": "tsc --project tsconfig.build.json && tsc-alias",
 		"start": "node dist/server.js",
